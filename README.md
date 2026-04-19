@@ -68,11 +68,4 @@ Add authentication
 Multi-language support
 UI theme customization
 
-If you want, I can also:
-
-add a requirements.txt
-add GitHub badges
-or make this ready for deployment on Streamlit Cloud
-
-
 
