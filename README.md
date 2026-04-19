@@ -1,6 +1,6 @@
 # AI Study Notes Generator
 
-A Streamlit-based web application that generates structured study notes using Google Gemini AI. The app allows users to input a topic and receive well-organized notes tailored to different levels of detail.
+A Streamlit-based web application that generates structured study notes using Google Gemini AI. The application allows users to input a topic and receive well-organized notes tailored to different levels of detail.
 
 Features
 Generate study notes for any topic
@@ -8,10 +8,10 @@ Multiple detail levels:
 Brief (quick revision)
 Standard (balanced explanation)
 In-depth (exam preparation)
-Structured output with clear sections
-Simple and minimal user interface
+Structured output with clearly defined sections
+Minimal and clean user interface
 Download generated notes as a text file
-Secure API key input using session state
+Secure API key handling using session state
 Technology Stack
 Python
 Streamlit
@@ -21,8 +21,8 @@ Project Structure
 ├── README.md
 Installation
 Clone the repository:
-git clone https://github.com/your-username/ai-study-notes.git
-cd ai-study-notes
+git clone https://github.com/rajpootvansh406/AI-Notes-Generator.git
+cd AI-Notes-Generator
 Install dependencies:
 pip install streamlit google-generativeai
 Run the application:
@@ -32,14 +32,14 @@ Enter your Gemini API key
 Provide a topic
 Select the desired level of detail
 Click "Generate Notes"
-Download the generated notes if needed
+Download the generated notes if required
 How It Works
 
-The application constructs a structured prompt based on user input and sends it to the Gemini model. The response is formatted using Markdown and displayed in the interface.
+The application constructs a structured prompt based on the selected topic and detail level. This prompt is sent to the Gemini model, which returns formatted notes. The output is displayed using Markdown for readability.
 
 Prompt Structure
 
-The generated notes follow a consistent structure:
+The generated notes follow a consistent format:
 
 Simple Explanation
 Key Points
@@ -48,15 +48,15 @@ Important Questions
 Summary
 Configuration
 
-You can modify:
+You can modify the application by editing:
 
-The prompt logic in the build_prompt function
-The model configuration (e.g., switching from gemini-2.5-flash)
-UI styling within the CSS block
+The build_prompt function for prompt customization
+The model configuration (e.g., changing gemini-2.5-flash)
+UI styling within the CSS section
 Notes
 An active internet connection is required
-Output quality depends on the AI model response
-API key is stored only during the session
+Output quality depends on the AI model
+The API key is stored only during the active session
 License
 
 This project is open-source and available for general use.
@@ -68,8 +68,11 @@ Add authentication
 Multi-language support
 UI theme customization
 
-If you want, I can also make:
+If you want, I can also:
 
-a stricter industry-style README (like top GitHub repos)
-deployment instructions (Streamlit Cloud)
-badges and versioning setup
+add a requirements.txt
+add GitHub badges
+or make this ready for deployment on Streamlit Cloud
+
+
+
